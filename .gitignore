@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env*
+.venv/
+*.log
+*.bin
+*.safetensors
+*.pt
+.cache/
+reproduction/
